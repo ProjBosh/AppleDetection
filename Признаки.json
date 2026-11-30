@@ -1,0 +1,13 @@
+{
+    "traits1": "redRatio",
+    "traits2": "greenRatio",
+    "traits3": "yellowRatio",
+    "traits4": "colorDominance",
+    "traits5": "meanHue",
+    "traits6": "meanSaturation",
+    "traits7": "meanValue",
+    "traits8": "roundness",
+    "traits9": "aspectRatio",
+    "traits10": "elongation",
+    "traits11": "texture"
+}
